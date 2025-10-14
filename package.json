@@ -1,0 +1,26 @@
+{
+  "name": "api-node",
+  "version": "1.0.0",
+  "description": "Curso da Udemy ensinando praticas de progamação do zero ao avançado.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "test": "jest test/*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/carolainesantos/API-NODE.git"
+  },
+  "author": "Carolaine",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/carolainesantos/API-NODE/issues"
+  },
+  "homepage": "https://github.com/carolainesantos/API-NODE#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
